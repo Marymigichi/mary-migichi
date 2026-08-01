@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-body bg-cream-50 text-ink-700 antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-blush-500 px-6 py-3 text-sm font-semibold text-white shadow-sm shadow-blush-500/30 transition-all hover:bg-blush-600 hover:shadow-md hover:shadow-blush-500/40 active:scale-[0.97] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-teal-500 px-6 py-3 text-sm font-semibold text-white shadow-sm shadow-teal-500/30 transition-all hover:bg-teal-600 hover:shadow-md active:scale-[0.97] disabled:opacity-50;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink-200 bg-white/70 px-5 py-2.5 text-sm font-medium text-ink-600 transition-all hover:border-teal-400 hover:text-teal-600 active:scale-[0.97];
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-blush-400 bg-transparent px-6 py-3 text-sm font-semibold text-blush-500 transition-all hover:bg-blush-50 active:scale-[0.97];
+  }
+  .input-field {
+    @apply w-full rounded-2xl border border-ink-200 bg-white px-4 py-3 text-sm text-ink-700 placeholder:text-ink-300 transition-colors focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-400/20;
+  }
+  .card {
+    @apply rounded-3xl bg-white shadow-sm shadow-ink-900/5 border border-ink-100/60;
+  }
+  .section-title {
+    @apply font-display text-3xl font-semibold text-ink-700 sm:text-4xl;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ddc79e;
+  border-radius: 9999px;
+  border: 2px solid #fdfbf7;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c9ad7d;
+}
+
+/* Hide scrollbar for horizontal scrollers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
